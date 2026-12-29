@@ -49,6 +49,7 @@ function getHyperswitchCurrencies(currency: string): number {
     case "LYD":
     case "OMR":
     case "TND":
+      return 3;
     default:
       return 2;
   }
